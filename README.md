@@ -1,59 +1,110 @@
-<<<<<<< HEAD
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# Bias Audit Report 
 
-This contains everything you need to run your app locally.
+## Group Project (Logic League)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1CQUlvfyu6kYfDY2iz2dR-JFW9bro3K3T
+**Program:** Tech Career Accelerator (CAPACITI)  
+**Project Type:** Bias Analysis and Mitigation in Machine Learning  
+**Application:** Loan Prediction Classification Model  
+**Team Size:** Individual / Group Project  
 
-## Run Locally
+🔗 **Deployed Application:** [Bias Auditor](https://bias-auditor.vercel.app/)  
+🔗 **Prototype Design:** [AI Studio Project](https://ai.studio/apps/drive/1CQUlvfyu6kYfDY2iz2dR-JFW9bro3K3T)  
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-=======
-# 🧠 AI Bias Auditor
-
-An end-to-end **AI Bias Audit platform** combining:
-- A **Google AI Studio App** (React frontend)
-- A **Google Colab Backend** for fairness audits and data visualization
+**Note:** The application requires a valid Gemini API key to run AI-powered analyses.  
 
 ---
 
-## 🚀 Features
+## Project Overview
 
-✅ Upload or describe any dataset  
-✅ Select sensitive features (e.g., Gender, Race, Age)  
-✅ Generate AI-powered bias audits via Gemini API  
-✅ Compute fairness metrics (Demographic Parity, Equalized Odds)  
-✅ Save results to Google Drive  
-✅ Export JSON, CSV, and Excel reports  
+The **Bias Audit Report** focuses on evaluating and mitigating potential biases in a loan prediction machine learning model. The project identifies affected demographic groups, quantifies bias using multiple fairness metrics, and implements mitigation techniques to improve equity in model predictions. Visualizations and statistical analyses support findings, while recommendations provide actionable insights for ethical AI deployment.
 
 ---
 
-## 🧩 Tech Stack
+## Objectives
 
-| Component | Technology |
-|------------|-------------|
-| Frontend | React + TypeScript + Tailwind |
-| AI Engine | Google Gemini API |
-| Backend | Flask (Python) |
-| Analysis | Google Colab Notebook (pandas, seaborn) |
+- Conduct a bias audit on a loan prediction ML model  
+- Apply at least 3 quantitative fairness metrics  
+- Identify affected demographic groups and bias patterns  
+- Implement 2+ bias mitigation techniques and compare performance pre- and post-mitigation  
+- Provide recommendations for dataset and model improvements  
+- Connect technical findings to real-world ethical implications  
 
 ---
 
-## 🛠️ Setup
+## Features
 
-### 1. Clone Repository
-```bash
-git clone https://github.com/YOUR-ORG/ai-bias-auditor.git
-cd ai-bias-auditor
->>>>>>> logicleague/main
+### Core Features
+- **Dataset & Model Analysis:** Examines potential biases in loan prediction datasets and classification outputs  
+- **Fairness Metrics:** Includes metrics such as demographic parity, equal opportunity, and disparate impact  
+- **Visualization:** Statistical and visual representation of bias patterns for technical and non-technical audiences  
+- **Mitigation Strategies:** Implements techniques such as re-weighting, resampling, and algorithmic fairness adjustments  
+- **Ethics Framework:** Provides actionable recommendations and connects findings to AI ethics principles  
+- **Comparison:** Performance comparison of the model before and after mitigation  
+
+---
+
+## Technical Specifications
+
+- **Fairness Toolkit:** IBM AI Fairness 360, Google What-If Tool, or equivalent  
+- **Analysis Platform:** Jupyter Notebook or Google Colab  
+- **Statistical Testing:** Validates bias findings using appropriate statistical tests  
+- **Code Documentation:** Fully commented, reproducible code for transparency  
+- **Visualizations:** Accessible charts suitable for both technical and non-technical audiences  
+- **API Integration:** Requires Gemini API key for AI-powered features  
+
+---
+
+## Implementation Details
+
+### User Flow
+1. Load the loan prediction dataset and trained classification model  
+2. Apply quantitative fairness metrics to identify bias patterns  
+3. Visualize and statistically analyze bias results  
+4. Implement mitigation strategies and re-evaluate model performance  
+5. Document findings, ethical considerations, and recommendations  
+
+### Technical Stack
+- **Python Libraries:** pandas, numpy, scikit-learn, matplotlib, seaborn, AI Fairness 360  
+- **Analysis Platform:** Jupyter Notebook / Google Colab  
+- **Statistical Methods:** Chi-square tests, confidence intervals, and fairness-specific metrics  
+- **AI Integration:** Gemini API for additional analysis and recommendations  
+
+---
+
+## Deliverables
+
+- **Complete Analysis Notebook:** Code, visualizations, and findings  
+- **Presentation:** 5-7 slides covering key bias patterns, mitigation strategies, real-world implications, and recommendations  
+- **Ethics Statement:** 500-word document connecting findings to broader AI ethics principles  
+- **References:** List of relevant research papers, fairness frameworks, and tools  
+
+---
+
+## Error Handling & Validation
+
+- Handles missing or inconsistent dataset values  
+- Ensures reproducibility and consistent metric calculations  
+- Highlights any limitations in mitigation strategies or fairness tools  
+- Provides clear warnings if statistical assumptions are violated  
+- Alerts users if the Gemini API key is invalid or missing  
+
+---
+
+## Evaluation Alignment
+
+- Technical depth in bias investigation and fairness analysis  
+- Effectiveness and clarity of mitigation strategies  
+- Quality and accessibility of visualizations and explanations  
+- Connection between technical findings and ethical implications  
+- Presentation clarity for technical and non-technical audiences  
+
+---
+
+## Conclusion
+
+The **Bias Audit Report for Loan Prediction Classification ML** demonstrates a systematic approach to identifying, quantifying, and mitigating bias in machine learning models. By combining fairness metrics, visual analysis, mitigation techniques, and an ethical framework, this project ensures a responsible and equitable deployment of AI in loan prediction decision-making.
+
